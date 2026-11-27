@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "id": "DL-MWYV0N8I",
+    "submittedAt": "2026-11-27T10:49:53.058Z",
+    "studentName": "Charan",
+    "rollNo": "21B91A0501",
+    "branch": "CSE - A",
+    "phone": "",
+    "teamMembers": "",
+    "projectTitle": "Brain Tumor Segmentation using Deep Learning",
+    "abstractText": "Deep learning project for automated brain MRI segmentation using convolutional neural networks.",
+    "projectLink": "https://github.com/JeedimetlaCharan704/dl-project-portal",
+    "fileUrl": null,
+    "fileName": null
+  }
+]
