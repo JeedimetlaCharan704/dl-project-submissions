@@ -1,16 +1,18 @@
 [
   {
-    "id": "DL-MWYV0N8I",
-    "submittedAt": "2026-11-27T10:49:53.058Z",
-    "studentName": "Charan",
-    "rollNo": "21B91A0501",
-    "branch": "CSE - A",
-    "phone": "",
-    "teamMembers": "",
-    "projectTitle": "Brain Tumor Segmentation using Deep Learning",
-    "abstractText": "Deep learning project for automated brain MRI segmentation using convolutional neural networks.",
-    "projectLink": "https://github.com/JeedimetlaCharan704/dl-project-portal",
-    "fileUrl": null,
-    "fileName": null
+    "id": "DL-2026-LG09",
+    "submittedAt": "2026-11-27T08:30:00.000Z",
+    "studentName": "Jeedimetla Charan",
+    "rollNo": "241U1R3026",
+    "branch": "CSE-DS (LG09)",
+    "phone": "9876543210",
+    "teamMembers": "Rakesh Jakkula (214U1R3020)",
+    "projectTitle": "AegisVault (SentinEL-4626): Autonomous Threat-Sentinel & Dynamic Rebalancing Engine for Tokenized ERC-4626 Vaults with On-Chain Invariant Guardrails",
+    "domain": "Deep Learning (LSTM / Transformer Threat Sentinel) + Web3 DeFi",
+    "abstractText": "A unified Deep Learning security and capital allocation engine for tokenized ERC-4626 vaults. Fuses real-time deep sequence models (inspecting pool reserve ratios, volatility spikes, and mempool signatures) with Sharpe-ratio optimization across lending pools and on-chain Solidity InvariantGuard circuit breakers (0.5% slippage cap, 40% allocation ceiling, 10% reserve floor) on Base Sepolia.",
+    "projectLink": "https://aegis-vault-blush.vercel.app",
+    "githubLink": "https://github.com/JeedimetlaCharan704/AegisVault",
+    "fileUrl": "https://github.com/JeedimetlaCharan704/AegisVault/raw/main/AEGISVAULT_PROJECT_PRESENTATION.pdf",
+    "fileName": "AEGISVAULT_PROJECT_PRESENTATION.pdf"
   }
 ]
