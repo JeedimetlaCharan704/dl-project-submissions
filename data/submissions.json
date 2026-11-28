@@ -12,7 +12,7 @@
     "abstractText": "A unified Deep Learning security and capital allocation engine for tokenized ERC-4626 vaults. Fuses real-time deep sequence models (inspecting pool reserve ratios, volatility spikes, and mempool signatures) with Sharpe-ratio optimization across lending pools and on-chain Solidity InvariantGuard circuit breakers (0.5% slippage cap, 40% allocation ceiling, 10% reserve floor) on Base Sepolia.",
     "projectLink": "https://aegis-vault-blush.vercel.app",
     "githubLink": "https://github.com/JeedimetlaCharan704/AegisVault",
-    "fileUrl": "https://github.com/JeedimetlaCharan704/AegisVault/raw/main/AEGISVAULT_PROJECT_PRESENTATION.pdf",
-    "fileName": "AEGISVAULT_PROJECT_PRESENTATION.pdf"
+    "fileUrl": "https://github.com/JeedimetlaCharan704/dl-project-submissions/raw/main/uploads/DEEP_LEARNING_PROJECT_REPORT_final.pdf",
+    "fileName": "DEEP_LEARNING_PROJECT_REPORT final.pdf"
   }
 ]
