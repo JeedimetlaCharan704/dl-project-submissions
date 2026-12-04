@@ -4,7 +4,7 @@
     "submittedAt": "2026-11-27T08:30:00.000Z",
     "studentName": "Jeedimetla Charan",
     "rollNo": "241U1R3026",
-    "branch": "CSE-DS (LG09)",
+    "branch": "CSE-DS",
     "phone": "9876543210",
     "teamMembers": "Rakesh Jakkula (214U1R3020)",
     "projectTitle": "AegisVault (SentinEL-4626): Autonomous Threat-Sentinel & Dynamic Rebalancing Engine for Tokenized ERC-4626 Vaults with On-Chain Invariant Guardrails",
@@ -13,6 +13,7 @@
     "projectLink": "https://aegis-vault-blush.vercel.app",
     "githubLink": "https://github.com/JeedimetlaCharan704/AegisVault",
     "fileUrl": "https://github.com/JeedimetlaCharan704/dl-project-submissions/raw/main/uploads/DEEP_LEARNING_PROJECT_REPORT_final.pdf",
-    "fileName": "DEEP_LEARNING_PROJECT_REPORT final.pdf"
+    "fileName": "DEEP_LEARNING_PROJECT_REPORT final.pdf",
+    "lgNumber": "LG 09"
   }
 ]
